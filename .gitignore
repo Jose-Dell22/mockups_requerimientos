@@ -6,6 +6,15 @@ bundle/
 
 # Archivos del sistema
 .docx
+.pdf
+.png
+.jpg
+.jpeg
+.gif
+.bmp
+.tiff
+.ico
+.webp
 .DS_Store
 Thumbs.db
 
