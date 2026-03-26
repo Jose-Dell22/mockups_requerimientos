@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Gestión Documental — Mockup funcional</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="app-shell">
+        <aside class="sidebar" aria-label="Navegación">
+          <div class="brand">
+            <div class="brand__logo">SGD</div>
+            <div class="brand__text">
+              <div class="brand__title">Gestión documental</div>
+              <div class="brand__subtitle">Mockup funcional</div>
+            </div>
+          </div>
+
+          <div class="sidebar__user" id="sidebarUser"></div>
+
+          <nav class="nav" id="nav"></nav>
+
+          <div class="sidebar__footer">
+            <button class="btn btn--ghost" id="btnResetDemo" type="button">
+              Reiniciar demo
+            </button>
+            <button class="btn btn--ghost" id="btnLogout" type="button">
+              Cerrar sesión
+            </button>
+          </div>
+        </aside>
+
+        <main class="main" aria-label="Contenido">
+          <header class="topbar">
+            <div class="topbar__left">
+              <button class="btn btn--ghost btn--icon" id="btnToggleSidebar" type="button" aria-label="Mostrar u ocultar menú">
+                ☰
+              </button>
+              <div>
+                <div class="page-title" id="pageTitle">Inicio</div>
+                <div class="page-subtitle" id="pageSubtitle">Sistema de Gestión Documental</div>
+              </div>
+            </div>
+            <div class="topbar__right">
+              <div class="pill" id="rolePill"></div>
+            </div>
+          </header>
+
+          <section class="content" id="view"></section>
+
+          <div class="toast-host" id="toastHost" aria-live="polite" aria-relevant="additions"></div>
+        </main>
+      </div>
+    </div>
+
+    <dialog class="dialog" id="dialog">
+      <form method="dialog" class="dialog__panel">
+        <div class="dialog__header">
+          <div class="dialog__title" id="dialogTitle">Confirmar</div>
+          <button class="btn btn--ghost btn--icon" value="cancel" aria-label="Cerrar">✕</button>
+        </div>
+        <div class="dialog__body" id="dialogBody"></div>
+        <div class="dialog__footer">
+          <button class="btn btn--ghost" value="cancel">Cancelar</button>
+          <button class="btn btn--danger" id="dialogConfirm" value="confirm">Confirmar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>

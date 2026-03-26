@@ -1,0 +1,61 @@
+# Dependencias
+
+node_modules/
+vendor/
+bundle/
+
+# Archivos del sistema
+.docx
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración del editor
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos temporales
+
+tmp/
+temp/
+*.tmp
+
+# Jekyll build
+
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby / Bundler
+
+.bundle/
+
+# Archivos de entorno
+
+.env
+.env.*
+
+# Cache
+
+.cache/
+.parcel-cache/
+
+# Archivos generados
+
+dist/
+build/
+coverage/
+
+# Archivos de sistema de Mac
+
+.AppleDouble
+.LSOverride
